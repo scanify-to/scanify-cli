@@ -1,0 +1,44 @@
+{
+  "name": "scanify",
+  "version": "1.0.0",
+  "description": "Check a link before you click it, from your terminal. Phishing and scam link checks from Scanify (scanify.to), no key needed.",
+  "license": "MIT",
+  "author": {
+    "name": "Karim Al Anani",
+    "url": "https://scanify.to/karim-al-anani"
+  },
+  "homepage": "https://scanify.to/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scanify-to/scanify-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/scanify-to/scanify-cli/issues"
+  },
+  "keywords": [
+    "scanify",
+    "cli",
+    "link-checker",
+    "url-scanner",
+    "phishing",
+    "scam",
+    "security",
+    "malware"
+  ],
+  "type": "module",
+  "bin": {
+    "scanify": "bin/scanify.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
