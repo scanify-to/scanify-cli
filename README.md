@@ -13,6 +13,8 @@ npx scanify github.com        # run it once, nothing to install
 npm install -g scanify        # or keep the scanify command
 ```
 
+Or run it straight from GitHub: `npx github:scanify-to/scanify-cli github.com`.
+
 Needs Node.js 18 or newer. No dependencies.
 
 ## Use it
